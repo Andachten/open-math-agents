@@ -1,0 +1,40 @@
+01:18:06 review disk: 81465 MB free, checkout budget 56
+01:18:06 budget pace: 133 calls/min, 7 min to reset, slots allowed 16
+01:18:09 merger: prepared sparse checkout for slot 5
+01:18:19 merger: prepared sparse checkout for slot 6
+01:18:21 budget (App token, limit 15000): core 13118, graphql 9970, queue 40544, busy 6/54
+01:18:21 review disk: 80224 MB free, checkout budget 56
+01:18:21 budget pace: 123 calls/min, 7 min to reset, slots allowed 16
+01:18:26 writer head: use #100550 matched=yes ms=1013
+01:18:31 merger: prepared sparse checkout for slot 7
+01:18:31 writer head: use #120760 matched=yes ms=-598
+01:18:32 writer head: use #122980 matched=yes ms=128
+01:18:35 budget (App token, limit 15000): core 13091, graphql 9961, queue 40544, busy 6/54
+01:18:35 review disk: 79447 MB free, checkout budget 56
+01:18:35 budget pace: 120 calls/min, 7 min to reset, slots allowed 16
+01:18:42 merger: prepared sparse checkout for slot 8
+01:18:47 merger: prepared sparse checkout for slot 9
+01:18:50 budget (App token, limit 15000): core 13051, graphql 9955, queue 40540, busy 9/54
+01:18:50 review disk: 76883 MB free, checkout budget 56
+01:18:50 budget pace: 133 calls/min, 7 min to reset, slots allowed 16
+01:18:57 merger: prepared sparse checkout for slot 10
+01:19:06 budget (App token, limit 15000): core 13019, graphql 9951, queue 40522, busy 10/54
+01:19:06 review disk: 75598 MB free, checkout budget 56
+01:19:06 budget pace: 128 calls/min, 6 min to reset, slots allowed 16
+01:19:07 merger: prepared sparse checkout for slot 11
+01:19:16 credit backfill: #78509 pending (step_not_registered_yet, 11 failure(s))
+01:19:17 credit backfill: #120087 pending (step_not_registered_yet, 10 failure(s))
+01:19:18 merger: prepared sparse checkout for slot 12
+01:19:19 credit backfill: #120156 pending (step_not_registered_yet, 10 failure(s))
+01:19:20 credit backfill: #120167 pending (step_not_registered_yet, 10 failure(s))
+01:19:22 budget (App token, limit 15000): core 13003, graphql 9945, queue 40522, busy 11/54
+01:19:22 review disk: 73914 MB free, checkout budget 56
+01:19:22 budget pace: 105 calls/min, 6 min to reset, slots allowed 16
+01:19:22 credit backfill: #120173 pending (step_not_registered_yet, 10 failure(s))
+01:19:22 credit backfill: 2026-12-01-merged-first: 84 done, 0 final, 0 given up, 13 left
+01:19:37 budget (App token, limit 15000): core 12993, graphql 9941, queue 40522, busy 12/54
+01:19:37 review disk: 72042 MB free, checkout budget 56
+01:19:37 budget pace: 83 calls/min, 6 min to reset, slots allowed 16
+backlog: 5 pull requests in this batch
+backlog: backlog batch: reusing private checkout (2634 MiB on disk)
+credit retries: 10 attempted, 0 acknowledged, 5/10 batched inputs in this group

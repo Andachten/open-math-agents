@@ -1,0 +1,18 @@
+01:17:31 row b105138-f0ab56008d83.3: batch verdict not on this runner yet, kept for a retry
+01:17:32 row b105766-91d0597b40a0.3: batch verdict not on this runner yet, kept for a retry
+01:17:33 row b108425-bf2ef179cd6d.3: batch verdict not on this runner yet, kept for a retry
+01:17:43 #171426 run 46785045322.1: 1s  Tphases=pr=0 end=1exit 0 skip: stale
+01:17:52 #121876 run 46783804505.1: 10s  Tphases=pr=0 refs=8 decide=9 lint=9 end=10exit 0 
+01:17:53 row b99430-e7cc7fbd0e4e.3: batch verdict not on this runner yet, kept for a retry
+01:17:55 #176683 run 46785429395.1: 3s  Tphases=pr=0 refs=2 decide=3 lint=3 end=3exit 0 REJECTED
+without a comment
+01:17:56 #176692 run 46785448996.1: 4s  Tphases=pr=0 refs=3 decide=3 lint=3 end=4exit 0 REJECTED
+without a comment
+01:18:42 row b124144-7c56e329c763.3: batch verdict not on this runner yet, kept for a retry
+01:18:43 row b124145-36e63ac8dbd9.3: batch verdict not on this runner yet, kept for a retry
+01:18:50 #124146 run 46320828603.1: 1s  Tphases=pr=0 prfallback=1 end=1exit 0 
+01:18:51 #124147 row b124147-6fabda7329ab.3: head moved to c1212b9fe951, saved batch row dropped
+01:18:54 #124147 run 46320854806.1: 1s  Tphases=pr=0 prfallback=0 end=1exit 0 skip: stale
+01:18:58 row b124148-1dda503b3111.3: batch verdict not on this runner yet, kept for a retry
+01:19:33 #79735 run b79735-777357dc6acf-r1796171670.3: 8s  Tphases=pr=0 prquery=0 refs=7 end=8exit 0 
+01:19:33 #79735 run b79735-777357dc6acf-r1796171670.3: held: statement mo-23916 is flagged, no verdict yet
